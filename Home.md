@@ -2,3 +2,4 @@ Welcome to the paper-survey wiki!
 # 参考文献に使えそうなリスト
 - ドローンを用いた被災状況動画撮影のポイント集(https://www.thr.mlit.go.jp/Bumon/B00097/K00360/drone/assets/doc/point.pdf)
 - A novel flood/water extraction index (FWEI) for identifying water and flooded areas using sentinel-2 visible and near-infrared spectral bands(水面の計算式) (https://link.springer.com/article/10.1007/s00477-024-02660-z)
+- 植物のスペクトル反射特性を用いたRGB画像からの近赤外線画像の推定(https://ipsj.ixsq.nii.ac.jp/ej/index.php?active_action=repository_view_main_item_detail&page_id=13&block_id=8&item_id=195876&item_no=1)
