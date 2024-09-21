@@ -4,3 +4,4 @@ Welcome to the paper-survey wiki!
 - A novel flood/water extraction index (FWEI) for identifying water and flooded areas using sentinel-2 visible and near-infrared spectral bands(水面の計算式) (https://link.springer.com/article/10.1007/s00477-024-02660-z)
 - 植物のスペクトル反射特性を用いたRGB画像からの近赤外線画像の推定(https://ipsj.ixsq.nii.ac.jp/ej/index.php?active_action=repository_view_main_item_detail&page_id=13&block_id=8&item_id=195876&item_no=1)
 - NDVIを使わずに植物や土壌を検出する指標まとめ(https://www.tuis.ac.jp/media/R1_J5_3.pdf)
+- レーザー光の反射強度を活用した地理情報取得の可能性に関する研究(https://www.gsi.go.jp/REPORT/HYOKA/14-1-hyoka14-1-4.html)
