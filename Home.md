@@ -6,3 +6,4 @@ Welcome to the paper-survey wiki!
 - NDVIを使わずに植物や土壌を検出する指標まとめ(https://www.tuis.ac.jp/media/R1_J5_3.pdf)
 - レーザー光の反射強度を活用した地理情報取得の可能性に関する研究(https://www.gsi.go.jp/REPORT/HYOKA/14-1-hyoka14-1-4.html)
 - 空撮映像を用いたMultiple Object Trackingと決定木による災害対応のための被害建物検出モデルの開発(https://ipsj.ixsq.nii.ac.jp/ej/?action=pages_view_main&active_action=repository_view_main_item_detail&item_id=232951&item_no=1&page_id=13&block_id=8)
+- レーザ測量時の反射強度と反射回数について (https://www.opengis.co.jp/techguidej/77LASptSelect_J.pdf)
