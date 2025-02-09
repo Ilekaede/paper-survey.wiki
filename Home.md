@@ -9,3 +9,4 @@ Welcome to the paper-survey wiki!
 - レーザ測量時の反射強度と反射回数について (https://www.opengis.co.jp/techguidej/77LASptSelect_J.pdf)
 - 道路とそれ以外を区別可能か？をまとめた調査書 (https://www.gsi.go.jp/common/000010297.pdf)
 - 林野庁が作成したレーザ測量とその活用に関する資料(https://www.rinya.maff.go.jp/j/keikaku/smartforest/attach/pdf/smart_forestry-13.pdf)
+- 能登半島沖地震　ドローン映像　国土交通省　研究利用可能(クレジットに記載必要)(https://www.tecforce.jp/202401/index.html)
