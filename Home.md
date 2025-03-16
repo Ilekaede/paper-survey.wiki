@@ -10,3 +10,4 @@ Welcome to the paper-survey wiki!
 - 道路とそれ以外を区別可能か？をまとめた調査書 (https://www.gsi.go.jp/common/000010297.pdf)
 - 林野庁が作成したレーザ測量とその活用に関する資料(https://www.rinya.maff.go.jp/j/keikaku/smartforest/attach/pdf/smart_forestry-13.pdf)
 - 能登半島沖地震　ドローン映像　国土交通省　研究利用可能(クレジットに記載必要)(https://www.tecforce.jp/202401/index.html)
+- デジタル庁、「ドローン、3D点群データ等の技術がもたらす未来と効果」(https://www.digital.go.jp/policies/digital-extraordinary-administrative-research-committee/regtechmap/interview-3ddata)
