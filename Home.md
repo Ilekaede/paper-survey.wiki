@@ -11,3 +11,10 @@ Welcome to the paper-survey wiki!
 - 林野庁が作成したレーザ測量とその活用に関する資料(https://www.rinya.maff.go.jp/j/keikaku/smartforest/attach/pdf/smart_forestry-13.pdf)
 - 能登半島沖地震　ドローン映像　国土交通省　研究利用可能(クレジットに記載必要)(https://www.tecforce.jp/202401/index.html)
 - デジタル庁、「ドローン、3D点群データ等の技術がもたらす未来と効果」(https://www.digital.go.jp/policies/digital-extraordinary-administrative-research-committee/regtechmap/interview-3ddata)
+- 地すべりと斜面崩壊の違い https://www.jseg.or.jp/chushikoku/wp-jseg/wp-content/uploads/2023/10/2-9.pdf
+- 豪雨時に発生する石礫型土石流の予測　https://www.jstage.jst.go.jp/article/sabo1973/44/3/44_3_12/_pdf/-char/ja
+- 第4回　土石流の発生・流動(流速・流下幅)　http://www5d.biglobe.ne.jp/~tom/DOSEKIRYU4.pdf
+- 第5回　土石流の発生・流動(波高・流下屈曲度)、http://www5d.biglobe.ne.jp/~tom/DOSEKIRYU5.pdf
+- 危害のおそれのある土地等の区域の設定、https://www.pref.chiba.lg.jp/kakan/dosya/documents/doseki-6syou.pdf
+- 家屋の破壊過程を考慮した土石流の数値シミュレーション、　https://www.jstage.jst.go.jp/article/jscejhe/74/4/74_I_919/_pdf/-char/ja
+- マニングの式 水流の形状と流速・流量の関係、　https://ariake-gyomin.net/top/file/hotei-hp/isahayabosai2/isahaya/flood/hydrolog/manning.html
