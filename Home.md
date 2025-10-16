@@ -18,3 +18,4 @@ Welcome to the paper-survey wiki!
 - 危害のおそれのある土地等の区域の設定、https://www.pref.chiba.lg.jp/kakan/dosya/documents/doseki-6syou.pdf
 - 家屋の破壊過程を考慮した土石流の数値シミュレーション、　https://www.jstage.jst.go.jp/article/jscejhe/74/4/74_I_919/_pdf/-char/ja
 - マニングの式 水流の形状と流速・流量の関係、　https://ariake-gyomin.net/top/file/hotei-hp/isahayabosai2/isahaya/flood/hydrolog/manning.html
+- 救助要項 救助の優先順位のことが21ページに書いてある https://www.fdma.go.jp/singi_kento/kento/items/post-52/05/kyuujo_youryou.pdf
