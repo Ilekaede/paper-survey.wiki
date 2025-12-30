@@ -20,3 +20,4 @@ Welcome to the paper-survey wiki!
 - マニングの式 水流の形状と流速・流量の関係、　https://ariake-gyomin.net/top/file/hotei-hp/isahayabosai2/isahaya/flood/hydrolog/manning.html
 - 救助要項 救助の優先順位のことが21ページに書いてある https://www.fdma.go.jp/singi_kento/kento/items/post-52/05/kyuujo_youryou.pdf
 - 土石流流下状況　時系列な土石流の速度が確認できる　https://www.pref.shizuoka.jp/_res/projects/default_project/_page_/001/043/591/dai4syou.pdf
+- 国土交通省砂防部「令和6年の土砂災害(速報値)」、土砂災害の傾向比較とか現場でなにやってるかとか書いてある　https://www.mlit.go.jp/mizukokudo/sabo/content/001877375.pdf
